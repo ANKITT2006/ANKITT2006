@@ -93,8 +93,9 @@ A Commodity Derivatives Intelligence Platform focused on MCX market data and cro
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ANKITT2006&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANKITT2006&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ANKITT2006&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Statistics" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ANKITT2006&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 ---
